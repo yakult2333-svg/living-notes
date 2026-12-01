@@ -21,7 +21,7 @@ living-notes/
 │   ├── living_notes_guard.js           # 零依赖核心参考实现（六节解析 + 白名单投影 + LCS Diff + 护栏校验）
 │   └── test_guard.js                   # 零依赖自检脚本（node reference/test_guard.js）
 └── docs/
-    └── 给小机看的_User_Profile_机制.pdf  # 4 页大正风排版速览版 PDF
+    └── 给小机看的_User_Profile_机制.pdf  # 速览版 PDF
 ```
 
 快速验证参考实现（仅需原生 Node.js，无任何第三方依赖）：
